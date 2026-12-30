@@ -16,6 +16,10 @@
     {
       "id": "persona5",
       "repository": "https://github.com/JhHarry/webspeak-skin-persona5"
+    },
+    {
+      "id": "atelier.gallery",
+      "repository": "https://github.com/xiaolan0v0/webspeak-skin-atelier-gallery"
     }
   ]
 }
